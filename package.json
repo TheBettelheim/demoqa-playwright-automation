@@ -1,0 +1,33 @@
+{
+  "name": "demoqa-playwright-automation",
+  "version": "1.0.0",
+  "description": "E2E автотесты для demoqa.com на Playwright + TypeScript с Page Object Model",
+  "private": false,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "e2e",
+    "automation",
+    "demoqa",
+    "page-object-model"
+  ],
+  "author": "TheBettelheim",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20 <22"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.3.3"
+  }
+}
